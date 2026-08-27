@@ -95,4 +95,8 @@ OpenTelemetry | Datadog | Grafana
 
 ## 🤝 Let's Connect
 LinkedIn => www.linkedin.com/in/arthur-fermino-franca
+
+
+
+
 Email => a166776@dac.unicamp.br
