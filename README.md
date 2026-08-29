@@ -6,13 +6,13 @@ I build data-intensive applications, AI systems and backend architectures,
 combining software engineering, analytics and business problem-solving.
 
 ## Currently focused on 🧐 
-- Agentic AI & RAG + KAG Architectures
+- Agentic RAG + KAG Architectures
 - Data Engineering & Orchestration
 - Backend Systems with Python
 - Observability & AI Production
 - DevOps & Security Management
 
-## What I work with
+## Stacks
 
 AI Engineering
 ├── AI Agents
@@ -23,14 +23,14 @@ AI Engineering
 
 Data Engineering
 ├── Python
+├── Golang
 ├── SQL
 ├── Apache Kafka
-├── Airflow / Prefect
-└── Data Pipelines ELT/ETL
+├── Airflow
+└── dbt
 
 Backend Engineering
 ├── FastAPI
-├── REST APIs
 ├── PostgreSQL
 ├── Redis
 ├── Kubernets
@@ -38,6 +38,7 @@ Backend Engineering
 
 Cloud & Observability
 ├── GCP
+├── AWS
 ├── OpenTelemetry
 ├── Datadog
 ├── Grafana
@@ -63,26 +64,6 @@ Hybrid AI knowledge architecture combining retrieval, contextual memory and agen
 Agentic workflow combining AI automation with human validation for critical decisions.
 
 `FastAPI` `PostgreSQL` `Agents` `HITL`
-
-→ View repository
-
-## 🛠️ Tech Stack
-Python | SQL | JavaScript | Scala | GO
-
-### Data
-PostgreSQL | BigQuery | Snowflake | Spark
-
-### AI
-LLMs | RAG | AI Agents | Vector Databases
-
-### Backend
-FastAPI | REST APIs | Docker | Kubernets
-
-### Data Orchestration
-Airflow | Kafka | dbt
-
-### Observability
-OpenTelemetry | Datadog | Grafana
 
 ## 🔬 Currently Exploring
 
