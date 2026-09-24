@@ -1,85 +1,18 @@
 # Hi, I'm Arthur 👋
 
-### Software, Data & AI Engineer from Brazil
-
 I build data-intensive applications, AI systems and backend architectures,
 combining software engineering, analytics and business problem-solving.
 
-## Currently focused on 🧐 
-- Agentic RAG + KAG Architectures
-- Vector Databases such as Qdrant, Milvus, ChromaDB, Pinecone
-- Data Engineering & Orchestration
-- Rust Agents using RIG Crates
-- Backend Systems with RUST
-- DevOps & Security Management & Observability
-- Cloud Architeture (AWS, AZURE, GCP)
+I'm a Data & AI Engineer with a background in analytics and a growing focus on building end-to-end data and AI systems.
 
-## Stacks
+My work spans data engineering, applied AI, backend development and cloud architecture, with hands-on experience building data pipelines, RAG and agentic applications, real-time event-driven systems, ML workflows and observability solutions.
 
-AI Engineering
-├── AI Agents
-├── RAG / CAG
-├── LLM Evaluation
-├── Human-in-the-Loop
-└── AI Observability
+I primarily work with Python, SQL and Rust, alongside technologies such as Databricks, MLflow, vector databases, streaming platforms and Cloud services across AWS, GCP and Azure.
 
-Data Engineering
-├── Python
-├── Golang
-├── SQL
-├── Apache Kafka
-├── Airflow
-└── dbt
-
-Backend Engineering
-├── FastAPI
-├── PostgreSQL
-├── Redis
-├── Kubernets
-└── Docker
-
-Cloud & Observability
-├── GCP
-├── AWS
-├── OpenTelemetry
-├── Datadog
-├── Grafana
-└── CI/CD
-
-## 🚀 Featured Projects
-
-### 🛡️ Cyber AI
-Agentic Cybersecurity system focused on autonomous analysis and AI-driven workflows.
-
-`Python` `AI Agents` `LLMs` `Observability` `Datadog`
-
-→ View repository
-
-### 🧠 Agentic RAG + CAG
-Hybrid AI knowledge architecture combining retrieval, contextual memory and agent orchestration.
-
-`Python` `RAG` `CAG` `Vector Search`
-
-→ View repository
-
-### 🔄 Human-in-the-Loop E-commerce
-Agentic workflow combining AI automation with human validation for critical decisions.
-
-`FastAPI` `PostgreSQL` `Agents` `HITL`
-
-## 🔬 Currently Exploring
-
-- Production-grade Agentic AI architectures
-- AI evaluation and Observability
-- Distributed data pipelines
-- Graph-based agent workflows
-- Memory architectures for LLM applications
-- DevOps and Security Management projects
+I'm particularly interested in open-source technologies, distributed systems, AI infrastructure and production-oriented engineering, with an emphasis on building systems that are observable, scalable and maintainable.
+This GitHub documents my experiments and projects across Data Engineering, Cyber Security, AI Engineering, Cloud and Software Engineering, focusing on learning through implementation and exploring how modern technologies can work together in real-world architectures.
 
 ## 🤝 Let's Connect
-LinkedIn => www.linkedin.com/in/arthur-fermino-franca
+LinkedIn: www.linkedin.com/in/arthur-fermino-franca
 
-
-
-
-Email => a166776@dac.unicamp.br
+Email: a166776@dac.unicamp.br
