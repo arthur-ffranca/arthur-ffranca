@@ -7,10 +7,12 @@ combining software engineering, analytics and business problem-solving.
 
 ## Currently focused on 🧐 
 - Agentic RAG + KAG Architectures
+- Vector Databases such as Qdrant, Milvus, ChromaDB, Pinecone
 - Data Engineering & Orchestration
-- Backend Systems with Python
-- Observability & AI Production
-- DevOps & Security Management
+- Rust Agents using RIG Crates
+- Backend Systems with RUST
+- DevOps & Security Management & Observability
+- Cloud Architeture (AWS, AZURE, GCP)
 
 ## Stacks
 
