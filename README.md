@@ -40,7 +40,7 @@ Research interests: uncertainty-aware routing, activation steering, inference en
 
 ## 05 / Engineering Stack
 
-<img src="assets/stack.svg" width="100%" alt="Engineering technology stack"/>
+<img src="assets/stack-kafka.svg" width="100%" alt="Engineering Stack"/>
 
 <img src="assets/divider.svg" width="100%"/>
 
