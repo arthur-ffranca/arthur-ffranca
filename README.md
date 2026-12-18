@@ -38,6 +38,8 @@ AI and Data Engineer focused on agentic systems, distributed infrastructure and 
 
 A simulated uncertainty-aware cascade reduced cost by 56.6% and mean latency by 52.3%, retaining 100% observed Top-1 accuracy across six valid cases (240 model executions).
 
+[Read Paper (PDF)](papers-researches/JEV.pdf)
+
 ---
 
 ### Between the Author and the Translator: Authorship Signals, Typographic Rhythm, and Emotional Lexicons in Translated Russian Classics
@@ -46,7 +48,7 @@ A simulated uncertainty-aware cascade reduced cost by 56.6% and mean latency by 
 
 Computational stylometry, LSTM training and lexical analysis. Authorship attribution achieved 91.67% leave-one-book-out accuracy across 240 held-out blocks from twelve works.
 
-[Research artifacts and source code](https://github.com/arthur-ffranca/literary-voice-lab)
+[Read Paper (PDF)](papers-researches/RUSSOS.pdf) · [Research artifacts and source code](https://github.com/arthur-ffranca/literary-voice-lab)
 
 ---
 
@@ -56,7 +58,7 @@ Computational stylometry, LSTM training and lexical analysis. Authorship attribu
 
 Spectral filtering, neural source separation and timing interventions across 65 audio conditions and 64 analysis windows, with 120,000 sampled weight settings. Signal measurements do not establish perceptual groove effects.
 
-*Full-text PDFs pending upload.*
+[Read Paper (PDF)](papers-researches/TECHNO.pdf)
 
 <img src="assets/divider.svg" width="100%"/>
 
