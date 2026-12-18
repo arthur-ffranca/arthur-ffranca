@@ -32,9 +32,31 @@ AI and Data Engineer focused on agentic systems, distributed infrastructure and 
 
 ## 04 / Publications & Papers
 
-<!-- Add verified paper titles, abstracts and publication links here. -->
+### JEV vs GPT-5: Uncertainty-Aware Routing in a RAG Cascade for Legal Decision-Making
 
-Research interests: uncertainty-aware routing, activation steering, inference engineering and agent evaluation.
+*September 2026 · AI Engineering*
+
+A simulated uncertainty-aware cascade reduced cost by 56.6% and mean latency by 52.3%, retaining 100% observed Top-1 accuracy across six valid cases (240 model executions).
+
+---
+
+### Between the Author and the Translator: Authorship Signals, Typographic Rhythm, and Emotional Lexicons in Translated Russian Classics
+
+*November 2026 · Computational Literature · Exploratory working paper*
+
+Computational stylometry, LSTM training and lexical analysis. Authorship attribution achieved 91.67% leave-one-book-out accuracy across 240 held-out blocks from twelve works.
+
+[Research artifacts and source code](https://github.com/arthur-ffranca/literary-voice-lab)
+
+---
+
+### What Remains When the Sound Changes? An Exploratory Study of Rhythm-Related Cues in Five Techno Recordings
+
+*December 2026 · Audio Signal Processing · Exploratory research note*
+
+Spectral filtering, neural source separation and timing interventions across 65 audio conditions and 64 analysis windows, with 120,000 sampled weight settings. Signal measurements do not establish perceptual groove effects.
+
+*Full-text PDFs pending upload.*
 
 <img src="assets/divider.svg" width="100%"/>
 
