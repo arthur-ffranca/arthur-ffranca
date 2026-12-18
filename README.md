@@ -22,10 +22,10 @@ AI and Data Engineer focused on agentic systems, distributed infrastructure and 
 ## 03 / Research Domains
 
 <div align="center">
-<img src="assets/agentic-systems.svg" width="49%" alt="Agentic Systems"/>
-<a href="#04--publications--papers"><img src="assets/papers.svg" width="49%" alt="Publications and Papers"/></a>
-<img src="assets/distributed-systems.svg" width="49%" alt="Distributed Systems"/>
-<img src="assets/model-evaluation.svg" width="49%" alt="Model Evaluation"/>
+<a href="#agentic-systems"><img src="assets/agentic-systems.svg" width="100%" alt="Agentic Systems"/></a>
+<a href="#04--publications--papers"><img src="assets/papers.svg" width="100%" alt="Publications and Papers"/></a>
+<a href="#distributed-systems--backend"><img src="assets/distributed-systems.svg" width="100%" alt="Distributed Systems"/></a>
+<a href="#model-evaluation--research"><img src="assets/model-evaluation.svg" width="100%" alt="Model Evaluation"/></a>
 </div>
 
 <img src="assets/divider.svg" width="100%"/>
@@ -65,6 +65,34 @@ Spectral filtering, neural source separation and timing interventions across 65 
 ## 05 / Engineering Stack
 
 <img src="assets/stack-kafka.svg" width="100%" alt="Engineering Stack"/>
+
+<img src="assets/divider.svg" width="100%"/>
+
+## 06 / Selected Projects
+
+### Agentic Systems
+
+- [agentic-fabric](https://github.com/arthur-ffranca/agentic-fabric)
+- [agentic-RAG](https://github.com/arthur-ffranca/agentic-RAG)
+- [agentic-solver](https://github.com/arthur-ffranca/agentic-solver)
+- [rust-rig-agent](https://github.com/arthur-ffranca/rust-rig-agent)
+- [LIA](https://github.com/arthur-ffranca/LIA)
+- [MATIS](https://github.com/arthur-ffranca/MATIS)
+
+### Distributed Systems & Backend
+
+- [golang-hexagonal-studies](https://github.com/arthur-ffranca/golang-hexagonal-studies)
+- [movies-in-rust-in-databricks](https://github.com/arthur-ffranca/movies-in-rust-in-databricks)
+- [data-auditor](https://github.com/arthur-ffranca/data-auditor)
+
+### Model Evaluation & Research
+
+- [Cognitive-Memory-Bench](https://github.com/arthur-ffranca/Cognitive-Memory-Bench)
+- [juridical_taxonomy](https://github.com/arthur-ffranca/juridical_taxonomy)
+- [literary-voice-lab](https://github.com/arthur-ffranca/literary-voice-lab)
+- [vocal-baseline-monitor](https://github.com/arthur-ffranca/vocal-baseline-monitor)
+
+[Explore all public repositories](https://github.com/arthur-ffranca?tab=repositories)
 
 <img src="assets/divider.svg" width="100%"/>
 
